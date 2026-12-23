@@ -75,8 +75,7 @@ async function main() {
   } else {
     const out = await cli([
       "company", "create",
-      "--name", company.name,
-      "--description", company.description,
+      "--payload-json", JSON.stringify({ name: company.name, description: company.description, budgetMonthlyCents: 20000 }),
       "--json",
     ]);
     companyId = tryParseJson(out)?.id ?? tryParseJson(out)?.company?.id;
@@ -117,18 +116,23 @@ async function main() {
       console.log(`الوكيل موجود مسبقاً: ${agent.name} — تخطي.`);
       continue;
     }
+    const manager = agent.reportsTo ? byName.get(agent.reportsTo) : null;
+    const payload = {
+      name: agent.name,
+      role: agent.role,
+      title: agent.title ?? agent.name,
+      capabilities: agent.instructions,
+      adapterType: agent.adapterType,
+      adapterConfig: { cwd: root },
+      budgetMonthlyCents: agent.budgetMonthlyCents,
+      ...(manager?.id ? { reportsTo: manager.id } : {}),
+    };
     const args = [
       "agent", "create",
       "--company-id", companyId,
-      "--name", agent.name,
-      "--role", agent.role,
-      "--adapter-type", agent.adapterType,
-      "--instructions", agent.instructions,
-      "--budget-monthly-cents", String(agent.budgetMonthlyCents),
+      "--payload-json", JSON.stringify(payload),
       "--json",
     ];
-    const manager = agent.reportsTo ? byName.get(agent.reportsTo) : null;
-    if (manager?.id) args.push("--reports-to", manager.id);
     try {
       const out = await cli(args);
       const created = tryParseJson(out);
