@@ -1,0 +1,20 @@
+{
+  "dependencies": {
+    "paperclipai": "2026.1221.0"
+  },
+  "description": "GLOBAL ZOOM GROUP — AI Business Operating System on Paperclip AI",
+  "engines": {
+    "node": ">=24.11.0"
+  },
+  "name": "global-zoom-group-paperclip",
+  "private": true,
+  "scripts": {
+    "doctor": "paperclipai doctor --data-dir ./.paperclip-data",
+    "onboard": "paperclipai onboard --yes --data-dir ./.paperclip-data",
+    "seed": "node scripts/seed.mjs",
+    "start": "paperclipai run --data-dir ./.paperclip-data",
+    "test": "node --test \"tests/*.test.mjs\""
+  },
+  "type": "module",
+  "version": "1.0.0"
+}

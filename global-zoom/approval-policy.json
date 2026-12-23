@@ -1,0 +1,86 @@
+{
+  "version": "1.0.0",
+  "principle": "المدير البشري (مجد الدين البلخي) هو صاحب القرار النهائي. كل إجراء خارجي ممنوع افتراضياً ولا يُنفذ إلا بموافقة صريحة على هذا الإجراء بعينه.",
+  "defaultDecision": "deny",
+  "externalActions": {
+    "email": {
+      "label": "إرسال بريد إلكتروني",
+      "requiresApproval": true
+    },
+    "whatsapp": {
+      "label": "إرسال رسالة WhatsApp",
+      "requiresApproval": true
+    },
+    "contact": {
+      "label": "التواصل مع أي شركة أو شخص خارجي",
+      "requiresApproval": true
+    },
+    "offer": {
+      "label": "إرسال عرض تجاري أو سعر",
+      "requiresApproval": true
+    },
+    "commitment": {
+      "label": "تقديم وعد أو التزام أو ضمان",
+      "requiresApproval": true
+    },
+    "meeting": {
+      "label": "تأكيد اجتماع",
+      "requiresApproval": true
+    },
+    "contract": {
+      "label": "توقيع أو اعتماد عقد",
+      "requiresApproval": true
+    },
+    "share": {
+      "label": "مشاركة وثائق أو معلومات سرية",
+      "requiresApproval": true
+    }
+  },
+  "internalActionsAllowed": [
+    "بحث من مصادر منشورة",
+    "تحليل داخلي",
+    "إعداد تقارير داخلية",
+    "إعداد مسودات مراسلات دون إرسال",
+    "تنظيم البيانات والسجلات"
+  ],
+  "approvalRequirements": {
+    "perAction": true,
+    "previousApprovalIsNotStandingAuthorization": true,
+    "mustShow": [
+      "الإجراء المقترح",
+      "المحتوى الكامل",
+      "الجهة المستهدفة",
+      "المخاطر",
+      "حالة تحقق الجهة"
+    ],
+    "approvalRecordFields": [
+      "actionType",
+      "target",
+      "contentHash",
+      "risks",
+      "approvedBy",
+      "approvedAt",
+      "expiresAt"
+    ]
+  },
+  "preMeetingVerificationProtocol": {
+    "requiredChecks": [
+      "الهوية القانونية للشركة",
+      "التسجيل والتراخيص والنشاط",
+      "الملكية والإدارة",
+      "هوية الممثل وصلاحياته",
+      "السمعة والامتثال",
+      "القدرة التجارية والفنية",
+      "المستندات والشهادات",
+      "القنوات الرسمية وتناسق المعلومات"
+    ],
+    "onMissingOrContradictory": "يُوقف الإجراء ويُصنف الملف قيد التحقق حتى استكمال التحقق وموافقة الإدارة.",
+    "noMeetingBeforeVerificationAndApproval": true
+  },
+  "identityRules": [
+    "لا ادعاء بتسجيل قانوني مكتمل أو مقر دائم أو مكاتب مفتوحة أو شراكات مؤكدة.",
+    "التسجيل ومكتبا دبي ودمشق خطط لعام 2027.",
+    "لا اختراع مشترين أو طلبات أو كميات أو قدرات شرائية غير مؤكدة.",
+    "الاستفسار أولي وغير ملزم ولا يشكل عرض شراء أو التزاماً تعاقدياً."
+  ]
+}

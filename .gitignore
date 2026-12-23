@@ -1,0 +1,21 @@
+# Paperclip runtime data (database, config, secrets) — never commit
+.paperclip-data/
+.paperclip/
+
+# Secrets and environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*.json
+secrets/
+
+# Node
+node_modules/
+npm-debug.log*
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/

@@ -1,0 +1,295 @@
+{
+  "sections": {
+    "companies": {
+      "label": "الشركات والمصانع",
+      "uniqueKeys": [
+        [
+          "legalName",
+          "country"
+        ],
+        [
+          "website"
+        ],
+        [
+          "registrationNumber",
+          "country"
+        ]
+      ],
+      "fields": {
+        "legalName": "الاسم القانوني",
+        "tradeName": "الاسم التجاري",
+        "country": "الدولة",
+        "city": "المدينة",
+        "activity": "النشاط",
+        "website": "الموقع الرسمي",
+        "registrationNumber": "رقم التسجيل",
+        "licenses": "التراخيص",
+        "ownership": "الملكية والإدارة",
+        "reputationNotes": "ملاحظات السمعة والامتثال",
+        "source": "مصدر المعلومة (رابط أو مستند)",
+        "sourceDate": "تاريخ المصدر",
+        "createdAt": "تاريخ الإنشاء",
+        "updatedAt": "تاريخ آخر تحديث",
+        "verificationStatus": "موثق | مؤكد جزئياً | يحتاج إلى تحقق | غير مثبت | متناقض | عالي المخاطر"
+      }
+    },
+    "suppliers": {
+      "label": "الموردون والمصدرون",
+      "uniqueKeys": [
+        [
+          "companyRef",
+          "product"
+        ]
+      ],
+      "fields": {
+        "companyRef": "مرجع الشركة",
+        "product": "المنتج",
+        "capacity": "القدرة الإنتاجية/التصديرية",
+        "certifications": "الشهادات",
+        "exportAuthorized": "مخول بالتصدير؟",
+        "terms": "شروط التسليم والدفع المنشورة",
+        "source": "مصدر المعلومة (رابط أو مستند)",
+        "sourceDate": "تاريخ المصدر",
+        "createdAt": "تاريخ الإنشاء",
+        "updatedAt": "تاريخ آخر تحديث",
+        "verificationStatus": "موثق | مؤكد جزئياً | يحتاج إلى تحقق | غير مثبت | متناقض | عالي المخاطر"
+      }
+    },
+    "buyers": {
+      "label": "المشترون والمستوردون",
+      "uniqueKeys": [
+        [
+          "companyRef",
+          "product"
+        ]
+      ],
+      "fields": {
+        "companyRef": "مرجع الشركة",
+        "product": "المنتج المطلوب",
+        "destination": "وجهة الاستيراد",
+        "volume": "الحجم إن كان موثقاً فقط",
+        "requirements": "المتطلبات والشهادات المطلوبة",
+        "source": "مصدر المعلومة (رابط أو مستند)",
+        "sourceDate": "تاريخ المصدر",
+        "createdAt": "تاريخ الإنشاء",
+        "updatedAt": "تاريخ آخر تحديث",
+        "verificationStatus": "موثق | مؤكد جزئياً | يحتاج إلى تحقق | غير مثبت | متناقض | عالي المخاطر"
+      }
+    },
+    "contacts": {
+      "label": "جهات الاتصال",
+      "uniqueKeys": [
+        [
+          "email"
+        ],
+        [
+          "phone",
+          "companyRef"
+        ]
+      ],
+      "fields": {
+        "name": "الاسم",
+        "companyRef": "مرجع الشركة",
+        "title": "الصفة",
+        "authority": "صلاحياته الموثقة",
+        "email": "البريد الرسمي",
+        "phone": "الهاتف المنشور",
+        "channel": "قناة التواصل الرسمية",
+        "source": "مصدر المعلومة (رابط أو مستند)",
+        "sourceDate": "تاريخ المصدر",
+        "createdAt": "تاريخ الإنشاء",
+        "updatedAt": "تاريخ آخر تحديث",
+        "verificationStatus": "موثق | مؤكد جزئياً | يحتاج إلى تحقق | غير مثبت | متناقض | عالي المخاطر"
+      }
+    },
+    "documents": {
+      "label": "المستندات والشهادات",
+      "uniqueKeys": [
+        [
+          "companyRef",
+          "type",
+          "issueDate"
+        ]
+      ],
+      "fields": {
+        "companyRef": "مرجع الشركة",
+        "type": "نوع المستند",
+        "issuer": "جهة الإصدار",
+        "issueDate": "تاريخ الإصدار",
+        "expiryDate": "تاريخ الانتهاء",
+        "fileRef": "مرجع الملف",
+        "authenticityNotes": "ملاحظات الأصالة",
+        "source": "مصدر المعلومة (رابط أو مستند)",
+        "sourceDate": "تاريخ المصدر",
+        "createdAt": "تاريخ الإنشاء",
+        "updatedAt": "تاريخ آخر تحديث",
+        "verificationStatus": "موثق | مؤكد جزئياً | يحتاج إلى تحقق | غير مثبت | متناقض | عالي المخاطر"
+      }
+    },
+    "opportunities": {
+      "label": "الفرص التجارية",
+      "uniqueKeys": [
+        [
+          "product",
+          "supplierRef",
+          "buyerRef"
+        ]
+      ],
+      "fields": {
+        "product": "المنتج",
+        "supplierRef": "مرجع المورد",
+        "buyerRef": "مرجع المشتري",
+        "stage": "المرحلة",
+        "risks": "المخاطر",
+        "nextStep": "الخطوة التالية الداخلية",
+        "source": "مصدر المعلومة (رابط أو مستند)",
+        "sourceDate": "تاريخ المصدر",
+        "createdAt": "تاريخ الإنشاء",
+        "updatedAt": "تاريخ آخر تحديث",
+        "verificationStatus": "موثق | مؤكد جزئياً | يحتاج إلى تحقق | غير مثبت | متناقض | عالي المخاطر"
+      }
+    },
+    "requests": {
+      "label": "الطلبات",
+      "uniqueKeys": [
+        [
+          "requesterRef",
+          "product",
+          "createdAt"
+        ]
+      ],
+      "fields": {
+        "requesterRef": "مرجع الطالب",
+        "product": "المنتج",
+        "specification": "المواصفة",
+        "quantity": "الكمية إن كانت مؤكدة",
+        "deliveryTerms": "شروط التسليم",
+        "paymentTerms": "شروط الدفع",
+        "status": "الحالة",
+        "source": "مصدر المعلومة (رابط أو مستند)",
+        "sourceDate": "تاريخ المصدر",
+        "createdAt": "تاريخ الإنشاء",
+        "updatedAt": "تاريخ آخر تحديث",
+        "verificationStatus": "موثق | مؤكد جزئياً | يحتاج إلى تحقق | غير مثبت | متناقض | عالي المخاطر"
+      }
+    },
+    "offers": {
+      "label": "العروض",
+      "uniqueKeys": [
+        [
+          "supplierRef",
+          "product",
+          "offerDate"
+        ]
+      ],
+      "fields": {
+        "supplierRef": "مرجع المورد",
+        "product": "المنتج",
+        "price": "السعر وشروطه كاملة",
+        "quantity": "الكمية والحد الأدنى",
+        "validity": "صلاحية العرض",
+        "deliveryTerms": "شروط التسليم",
+        "paymentTerms": "شروط الدفع",
+        "offerDate": "تاريخ العرض",
+        "source": "مصدر المعلومة (رابط أو مستند)",
+        "sourceDate": "تاريخ المصدر",
+        "createdAt": "تاريخ الإنشاء",
+        "updatedAt": "تاريخ آخر تحديث",
+        "verificationStatus": "موثق | مؤكد جزئياً | يحتاج إلى تحقق | غير مثبت | متناقض | عالي المخاطر"
+      }
+    },
+    "deals": {
+      "label": "الصفقات قيد التحليل",
+      "uniqueKeys": [
+        [
+          "opportunityRef"
+        ]
+      ],
+      "fields": {
+        "opportunityRef": "مرجع الفرصة",
+        "landedCost": "حساب التكلفة الواصلة",
+        "margin": "الهامش التقديري",
+        "risks": "المخاطر",
+        "approvalStatus": "حالة الموافقة الإدارية",
+        "status": "الحالة",
+        "source": "مصدر المعلومة (رابط أو مستند)",
+        "sourceDate": "تاريخ المصدر",
+        "createdAt": "تاريخ الإنشاء",
+        "updatedAt": "تاريخ آخر تحديث",
+        "verificationStatus": "موثق | مؤكد جزئياً | يحتاج إلى تحقق | غير مثبت | متناقض | عالي المخاطر"
+      }
+    },
+    "correspondence": {
+      "label": "المراسلات والمتابعات",
+      "uniqueKeys": [
+        [
+          "companyRef",
+          "channel",
+          "sentAt"
+        ]
+      ],
+      "fields": {
+        "companyRef": "مرجع الشركة",
+        "channel": "القناة",
+        "direction": "صادرة | واردة | مسودة",
+        "subject": "الموضوع",
+        "contentRef": "مرجع المحتوى",
+        "approvalRef": "مرجع الموافقة الصريحة قبل الإرسال",
+        "sentAt": "تاريخ الإرسال الفعلي",
+        "followUpAt": "موعد المتابعة",
+        "source": "مصدر المعلومة (رابط أو مستند)",
+        "sourceDate": "تاريخ المصدر",
+        "createdAt": "تاريخ الإنشاء",
+        "updatedAt": "تاريخ آخر تحديث",
+        "verificationStatus": "موثق | مؤكد جزئياً | يحتاج إلى تحقق | غير مثبت | متناقض | عالي المخاطر"
+      }
+    },
+    "marketReports": {
+      "label": "تقارير الأسواق",
+      "uniqueKeys": [
+        [
+          "product",
+          "market",
+          "reportDate"
+        ]
+      ],
+      "fields": {
+        "product": "المنتج",
+        "market": "السوق/الدولة",
+        "reportDate": "تاريخ التقرير",
+        "priceRange": "نطاق الأسعار وشروطها",
+        "supplyDemand": "العرض والطلب",
+        "outlook": "التوقعات مع عدم اليقين",
+        "source": "مصدر المعلومة (رابط أو مستند)",
+        "sourceDate": "تاريخ المصدر",
+        "createdAt": "تاريخ الإنشاء",
+        "updatedAt": "تاريخ آخر تحديث",
+        "verificationStatus": "موثق | مؤكد جزئياً | يحتاج إلى تحقق | غير مثبت | متناقض | عالي المخاطر"
+      }
+    },
+    "risks": {
+      "label": "سجل المخاطر والتحقق",
+      "uniqueKeys": [
+        [
+          "companyRef",
+          "riskType",
+          "detectedAt"
+        ]
+      ],
+      "fields": {
+        "companyRef": "مرجع الشركة",
+        "riskType": "نوع الخطر",
+        "severity": "الخطورة",
+        "evidence": "الأدلة والمصادر",
+        "detectedAt": "تاريخ الاكتشاف",
+        "mitigation": "إجراء التخفيف",
+        "status": "مفتوح | قيد التحقق | مغلق",
+        "source": "مصدر المعلومة (رابط أو مستند)",
+        "sourceDate": "تاريخ المصدر",
+        "createdAt": "تاريخ الإنشاء",
+        "updatedAt": "تاريخ آخر تحديث",
+        "verificationStatus": "موثق | مؤكد جزئياً | يحتاج إلى تحقق | غير مثبت | متناقض | عالي المخاطر"
+      }
+    }
+  }
+}
